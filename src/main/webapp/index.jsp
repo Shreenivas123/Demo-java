@@ -460,10 +460,10 @@
             </div>
         </div>
         <div class="project-card reveal">
-            <h3>Blue/Green ALB Monitor</h3>
+            <h3>Blue/Green ALB Monitor demo</h3>
             <p>Rundeck-driven Bash automation to check ALB traffic weight distribution across blue/green deployments with AWS SES email alerting.</p>
             <div class="tech-tags">
-                <span>AWS ALB</span><span>Rundeck</span><span>Bash</span><span>SES</span>
+                <span>AWS ALB test</span><span>Rundeck</span><span>Bash</span><span>SES</span>
             </div>
         </div>
         <div class="project-card reveal">
